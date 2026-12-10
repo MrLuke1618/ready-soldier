@@ -1,11 +1,12 @@
 {
-    "id":  "ready-soldier",
-    "title":  "Ready, Soldier",
-    "tagline":  "3D tactical military FPS with real PiP 3D scopes, parkour, destructible cover, and Endless Horde.",
-    "category":  "3D Tactical Military FPS",
-    "status":  "playable",
-    "playground_url":  "https://playground.google/g/a2wCIE",
-    "iarc_rating_id":  "ef6da625-3391-8f7f-81f0-3fd10de347df",
-    "github_url":  "https://github.com/MrLuke1618/ready-soldier",
-    "cloudflare_url":  "https://ready-soldier.pages.dev"
+  "id": "ready-soldier",
+  "title": "Ready, Soldier",
+  "tagline": "3D tactical military FPS with real PiP 3D scopes, parkour, destructible cover, and Endless Horde.",
+  "category": "3D Tactical Military FPS",
+  "status": "playable",
+  "playground_url": "https://playground.google/g/a2wCIE",
+  "iarc_rating_id": "ef6da625-3391-8f7f-81f0-3fd10de347df",
+  "github_url": "https://github.com/MrLuke1618/ready-soldier",
+  "cloudflare_url": "https://ready-soldier.pages.dev",
+  "cloudflare_preview_url": "https://b251fbd1.ready-soldier.pages.dev"
 }
